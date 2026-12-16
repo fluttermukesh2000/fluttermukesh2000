@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="490" height="200" viewBox="0 0 490 200" role="img" aria-label="Top languages for fluttermukesh2000">
 <rect width="490" height="200" rx="8" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="36" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" font-weight="bold" fill="#58a6ff">top languages</text>
-<text x="245" y="112" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#8b949e">No language data yet</text><text x="245" y="134" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#8b949e">push some code and this card will light up</text>
+<g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5"><circle cx="30" cy="58" r="5" fill="#3572A5"/><text x="44" y="62" fill="#c9d1d9">Python</text><rect x="150" y="52" width="254" height="11" rx="5.5" fill="#21262d"/><rect x="150" y="52" width="0" height="11" rx="5.5" fill="#3572A5"><animate attributeName="width" from="0" to="254.0" begin="0ms" dur="800ms" fill="freeze"/></rect><text x="466" y="62" text-anchor="end" fill="#8b949e">100.0%</text></g>
 </svg>
