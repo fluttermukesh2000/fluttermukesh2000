@@ -3,7 +3,7 @@
 
 🌱 I’m currently building awesome apps with **Flutter & Dart**  
 👨‍💻 All of my projects are available on my GitHub repositories  
-💬 Ask me about **Flutter, Android, React, Node.js, or Firebase**  
+💬 Ask me about **Flutter, Android, React,Firebase**  
 ⚡ Fun fact: **Turning coffee into clean code!**
 
 <h3 align="left">Connect with me:</h3>
