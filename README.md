@@ -1,34 +1,67 @@
-<h1 align="center">Hi 👋, I'm Mukesh</h1>
-<h3 align="center">A passionate Flutter & Mobile App Developer from India</h3>
+<div align="center">
 
-🌱 I’m currently building awesome apps with **Flutter & Dart**  
-👨‍💻 All of my projects are available on my GitHub repositories  
-💬 Ask me about **Flutter, Android, React, Firebase**  
-⚡ Fun fact: **Turning coffee into clean code!**
+<table>
+  <tr>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="avi-ascii.svg">
+        <source media="(prefers-color-scheme: light)" srcset="avi-ascii-light.svg">
+        <img alt="ASCII portrait of Mukesh Aswal" src="avi-ascii.svg" width="370">
+      </picture>
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="info-card.svg">
+        <source media="(prefers-color-scheme: light)" srcset="info-card-light.svg">
+        <img alt="Profile info card" src="info-card.svg" width="490">
+      </picture>
+    </td>
+  </tr>
+</table>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://profile.indeed.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Indeed-2164f3?style=for-the-badge&logo=indeed&logoColor=white" alt="Indeed" />
-  </a>
-  <a href="https://www.naukri.com/mnjuser/profile" target="_blank">
-    <img src="https://img.shields.io/badge/Naukri-275DF5?style=for-the-badge&logo=naukri&logoColor=white" alt="Naukri" />
-  </a>
-  <a href="https://instagram.com/your-insta-id" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+## Contribution Graph
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> 
-  <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> 
-  <a href="https://react.dev/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="nodejs" width="40" height="40"/> </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="contrib-heatmap.svg">
+  <source media="(prefers-color-scheme: light)" srcset="contrib-heatmap-light.svg">
+  <img alt="Contribution heatmap" src="contrib-heatmap.svg" width="860">
+</picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fluttermukesh2000&show_icons=true&theme=tokyonight" alt="fluttermukesh2000" />
-</p>
+<table>
+  <tr>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="stats-card.svg">
+        <source media="(prefers-color-scheme: light)" srcset="stats-card-light.svg">
+        <img alt="GitHub stats" src="stats-card.svg" width="490">
+      </picture>
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="streak-card.svg">
+        <source media="(prefers-color-scheme: light)" srcset="streak-card-light.svg">
+        <img alt="Contribution streak" src="streak-card.svg" width="490">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="langs-card.svg">
+  <source media="(prefers-color-scheme: light)" srcset="langs-card-light.svg">
+  <img alt="Top languages" src="langs-card.svg" width="490">
+</picture>
+
+## Tech Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<sub>updated daily by GitHub Actions · fluttermukesh2000</sub>
+
+</div>
