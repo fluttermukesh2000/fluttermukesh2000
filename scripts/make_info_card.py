@@ -18,7 +18,7 @@ PROFILE = [
     ("Name", "Mukesh Aswal"),
     ("Role", "Flutter Developer | Mobile App Developer"),
     ("Location", "Noida, India"),
-    ("Company", "Vishisth Technologies"),
+    ("Company", "Immortal technologies private limited"),
     ("Focus", "Building scalable & user-friendly apps"),
     ("Stack", "Flutter, Dart, Android, React, Firebase, Node.js, Git"),
     ("Email", "mukesha00276@gmail.com"),
